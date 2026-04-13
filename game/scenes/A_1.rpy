@@ -2,6 +2,8 @@ label choice_right:
 
     hide screen nav
 
+    scene b
+
     "´It's clearly to the left,´ you tell yourself, as you walk deeper into a forest."
 
     "You could swear you could see the trees and animals there watching you and laughing at you."

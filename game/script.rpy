@@ -9,7 +9,7 @@ label start:
 
     define pov = Character("[povname]")
     define e = Character(".......")
-    
+
     $RouteDefine = None
 
     # Muestra una imagen de fondo: Aquí se usa un marcador de posición por
@@ -18,15 +18,16 @@ label start:
 
     scene nothing
 
-    e "You're in the middle of a field, it's night, your body aches, your mouth tastes awful"
+    "You're in the middle of a field, it's night, your body aches, your mouth tastes awful"
 
-    e "And, no, it's not what it seems, that's what you want to believe."
+    "And, no, it's not what it seems, that's what you want to believe."
 
     show screen nav
 
     "Choose a route"
 
     while RouteDefine == None:
+        "Choose a route"
         $ renpy.pause(0.1, hard=True)  # bloquea hasta que se haga clic
 
 

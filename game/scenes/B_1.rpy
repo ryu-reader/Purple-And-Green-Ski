@@ -1,6 +1,9 @@
 label choice_left:
 
+
     hide screen nav
+
+    scene c
 
     "It's clearly on the right"
 

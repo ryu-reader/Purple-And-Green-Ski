@@ -1645,7 +1645,35 @@ screen nav():
         idle "gui/icons/flecha_3.png"
         xalign 0.5 
         yalign 0.1
-        action [SetVariable("RouteDefine", "front"), Jump("choice2")]
+        action [SetVariable("RouteDefine", "front"), Jump("choice_front")]
         at transform:
             rotate 360
+
+
+screen navTown():
+
+
+    imagebutton:
+        idle "gui/icons/flecha_3.png"
+        xalign 0.5 
+        yalign 0.1
+        action [SetVariable("RouteDefineTown", "front"), Jump("town_front")]
+        at transform:
+            rotate 360
+
+
+    imagebutton:
+        idle "gui/icons/flecha_3.png"
+        xalign 0.8 
+        yalign 0.5
+        action [SetVariable("RouteDefineTown", "right"), Jump("town_right")]
+        at transform:
+            rotate 90
+    imagebutton:
+        idle "gui/icons/flecha_3.png"
+        xalign 0.1 
+        yalign 0.5
+        action [SetVariable("RouteDefineTown", "left"), Jump("town_left")]
+        at transform:
+            rotate -90
         

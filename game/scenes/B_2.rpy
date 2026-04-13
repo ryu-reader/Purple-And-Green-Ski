@@ -9,6 +9,9 @@ label choice_left_GO:
 
     "As you walk, you decide to look at the sky, because of the mental confusion they feel above you."
     "You don't know if it's day or night, yes, that's how screwed you are, however, the more you look at it, the more you manage to see something easy for you to recognize"
+
+    scene moon
+
     "The moon, that giant sphere of the universe"
     "She's always there, silently observing everything and everyone, as beautiful as ever..."
 
